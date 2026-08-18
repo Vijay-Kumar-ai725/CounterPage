@@ -1,0 +1,1 @@
+{"uuid":"98d4da07-5b04-4670-96cc-59c764f79678","name":"runScenario","children":["6785a99f-6635-4953-9e83-79cd3798bcce"],"befores":[{"name":"scenarios","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1778501257102,"stop":1778501257103}],"afters":[],"start":1778501257101,"stop":1778501263721}
